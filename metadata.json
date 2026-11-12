@@ -1,0 +1,8 @@
+{
+  "name": "Patil's Fitness Gym - Dharwad",
+  "description": "Premium dark athletic website for Patil's Fitness Gym in Dharwad, Karnataka. Featuring verified training zones, morning & evening hours, live status, membership inquiry, and direct WhatsApp & Call access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
